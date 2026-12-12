@@ -18,6 +18,6 @@ Predicts whether a machine will fail, using the AI4I 2020 Predictive Maintenance
 Run `jupyter notebook`, open `[notebook name].ipynb`, and choose Kernel > Restart Kernel and Run All Cells. A fixed random seed (`random_state=42`) is used throughout, so results are reproducible.
 
 ## Files
-- `[notebook name].ipynb`: code, outputs and written answers (Q2, Q3, then Q1)
+- `Machine_predictor.ipynb`: code, outputs and written answers (Q2, Q3, then Q1)
 - `requirements.txt`: required libraries
 - `README.md`: this file
